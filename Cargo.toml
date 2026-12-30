@@ -1,0 +1,15 @@
+[package]
+name = "ghpush"
+version = "0.1.0"
+edition = "2021"
+description = "Fast, safe CLI tool in Rust to initialize, scan, commit, and push repositories to GitHub"
+readme = "README.md"
+
+[[bin]]
+name = "ghpush"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
