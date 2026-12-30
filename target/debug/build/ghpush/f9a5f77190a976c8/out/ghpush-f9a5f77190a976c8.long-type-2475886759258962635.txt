@@ -1,0 +1,1 @@
+Map<std::slice::Iter<'_, gitignore::TemplateKind>, fn(gitignore::TemplateKind) -> &'static str {gitignore::TemplateKind::label}>
